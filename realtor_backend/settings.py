@@ -128,6 +128,7 @@ MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 
 # CORS settings
 CORS_ALLOWED_ORIGINS = [
+    "https://shreetajrealtor-web-frontend.vercel.app",
     "https://shreetajrealtor-xi.vercel.app",
     "https://shreetajrealtor.pythonanywhere.com",
     "https://shreetajrealtor.vercel.app",
