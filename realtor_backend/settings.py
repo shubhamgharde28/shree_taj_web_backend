@@ -132,6 +132,8 @@ CORS_ALLOWED_ORIGINS = [
     "https://shreetajrealtor-xi.vercel.app",
     "https://shreetajrealtor.pythonanywhere.com",
     "https://shreetajrealtor.vercel.app",
+    "https://shreetajgroup.in",
+    "https://www.shreetajgroup.in",
     # optionally local dev:
     "http://localhost:3000",
     "http://127.0.0.1:3000",
